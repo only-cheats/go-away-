@@ -1,0 +1,59 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>enZo</title><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><style>
+html,body{margin:0;height:100%;background:#000;overflow:hidden;-webkit-tap-highlight-color:transparent}
+body{display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:-apple-system,Helvetica,sans-serif;color:#fff}
+#ld{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#000;z-index:9;transition:opacity .7s ease}
+#ld.off{opacity:0;pointer-events:none}
+.gt{background:linear-gradient(180deg,#fff,#9bd5ff 60%,#a98bff);-webkit-background-clip:text;background-clip:text;color:transparent}
+#pc{font-size:15vw;font-weight:200;letter-spacing:.04em;font-variant-numeric:tabular-nums}
+#lb{margin-top:1.5vh;font-size:3vw;letter-spacing:.6em;text-indent:.6em;color:#6f7aa8;animation:b 1.4s ease-in-out infinite}
+@keyframes b{50%{opacity:.3}}
+#bar{margin-top:4vh;width:55vw;height:2px;background:#15182a;border-radius:2px;overflow:hidden}
+#fl{height:100%;width:0;background:linear-gradient(90deg,#6a5cff,#4fd0ff);box-shadow:0 0 12px #6a8bff}
+.glow{position:fixed;left:50%;top:50%;width:90vmin;height:90vmin;margin:-45vmin 0 0 -45vmin;border-radius:50%;background:radial-gradient(circle,rgba(120,80,255,.28),rgba(0,200,255,.10) 45%,transparent 70%);opacity:0;pointer-events:none}
+.go .glow{animation:g 6s ease-in-out infinite}
+@keyframes g{0%,100%{opacity:.25;transform:scale(.85)}50%{opacity:1;transform:scale(1)}}
+.t{position:relative;display:flex;font-size:8vw;font-weight:800;letter-spacing:.02em;white-space:nowrap}
+.t span{display:inline-block;opacity:0;filter:drop-shadow(0 0 14px rgba(130,150,255,.7))}
+.go .t span{animation:l 1.2s ease-out forwards}
+@keyframes l{0%{opacity:0;transform:translateY(24px) scale(.8);filter:blur(12px)}100%{opacity:1;transform:none;filter:blur(0) drop-shadow(0 0 14px rgba(130,150,255,.7))}}
+.line{position:relative;height:2px;margin-top:3vh;width:0;opacity:0;background:linear-gradient(90deg,transparent,#8ab4ff,transparent)}
+.go .line{animation:w 1.6s ease-out 1s forwards}
+@keyframes w{to{width:60vw;opacity:1}}
+#menu{position:relative;display:flex;flex-direction:column;align-items:center;gap:2.2vh;max-height:0;opacity:0;overflow:hidden;transition:max-height 1s ease,opacity 1s ease .3s,margin-top 1s ease;margin-top:0}
+.up #menu{max-height:40vh;opacity:1;margin-top:7vh}
+.btn{width:64vw;padding:2.1vh 0;border-radius:999px;font-size:4.2vw;font-weight:700;letter-spacing:.04em;text-align:center;cursor:pointer;user-select:none;-webkit-user-select:none;transition:transform .15s}
+.btn:active{transform:scale(.95)}
+.b1{background:linear-gradient(90deg,#6a5cff,#4fd0ff);color:#fff;box-shadow:0 0 24px rgba(106,140,255,.55)}
+.b2{border:1.5px solid rgba(160,180,255,.45);color:#cdd6ff;background:rgba(255,255,255,.04)}
+#cr{position:fixed;inset:0;z-index:8;background:rgba(0,0,0,.94);display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .5s ease}
+#cr.on{opacity:1;pointer-events:auto}
+#cr h2{margin:0 0 5vh;font-size:6vw;letter-spacing:.5em;text-indent:.5em;font-weight:300}
+.card{display:flex;flex-direction:column;align-items:center;margin:2.5vh 0;transform:translateY(20px);opacity:0;transition:all .6s ease}
+#cr.on .card{transform:none;opacity:1}
+#cr.on .card:nth-of-type(2){transition-delay:.35s}
+.av{width:24vw;height:24vw;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11vw;font-weight:800;color:#fff}
+.a1{background:linear-gradient(135deg,#6a5cff,#4fd0ff);box-shadow:0 0 28px rgba(106,140,255,.6)}
+.a2{background:#f0eee6;box-shadow:0 0 28px rgba(217,119,87,.55)}
+.nm{margin-top:1.6vh;font-size:5.4vw;font-weight:700}
+.rl{margin-top:.4vh;font-size:3.3vw;color:#8890b5;letter-spacing:.08em}
+#cr .btn{margin-top:5vh;width:40vw}
+</style></head><body><div id="ld"><div id="pc" class="gt">0</div><div id="lb">LOADING</div><div id="bar"><div id="fl"></div></div></div>
+<div class="glow"></div><div class="t" id="t"></div><div class="line"></div>
+<div id="menu"><div class="btn b1" id="rr">Get Rickrolled</div><div class="btn b2" id="cb">Credits</div></div>
+<div id="cr"><h2 class="gt">CREDITS</h2>
+<div class="card"><div class="av a1">Z</div><div class="nm">enZo</div><div class="rl">IDEE &amp; DESIGN</div></div>
+<div class="card"><div class="av a2"><svg viewBox="0 0 100 100" width="62%" height="62%" stroke="#d97757" stroke-width="7.5" stroke-linecap="round"><line x1="50" y1="50" x2="83.7" y2="54.7"/><line x1="50" y1="50" x2="68.9" y2="64.8"/><line x1="50" y1="50" x2="61.6" y2="78.7"/><line x1="50" y1="50" x2="47.2" y2="69.8"/><line x1="50" y1="50" x2="29.7" y2="76.0"/><line x1="50" y1="50" x2="25.9" y2="59.7"/><line x1="50" y1="50" x2="20.3" y2="45.8"/><line x1="50" y1="50" x2="32.7" y2="36.5"/><line x1="50" y1="50" x2="37.3" y2="18.5"/><line x1="50" y1="50" x2="53.5" y2="25.2"/><line x1="50" y1="50" x2="67.9" y2="27.1"/><line x1="50" y1="50" x2="69.5" y2="42.1"/></svg></div><div class="nm">Claude</div><div class="rl">CODE</div></div>
+<div class="btn b2" id="cx">Zur&uuml;ck</div></div>
+<script>
+var s="enZo-madeWithAI",t=document.getElementById("t");
+for(var i=0;i<s.length;i++){var e=document.createElement("span");e.textContent=s[i];e.style.animationDelay=(i*0.09)+"s";
+e.style.background="linear-gradient(180deg,#fff,#9bd5ff 60%,#a98bff)";e.style.webkitBackgroundClip="text";e.style.backgroundClip="text";e.style.color="transparent";t.appendChild(e)}
+var pc=document.getElementById("pc"),fl=document.getElementById("fl"),ld=document.getElementById("ld"),st=Date.now(),D=2800;
+function tick(){var x=Math.min(1,(Date.now()-st)/D),v=Math.round(100*(1-Math.pow(1-x,2.2)));pc.textContent=v;fl.style.width=v+"%";
+if(x<1){requestAnimationFrame(tick)}else{setTimeout(function(){ld.className="off";setTimeout(function(){document.body.className="go";setTimeout(function(){document.body.className="go up"},3300)},500)},300)}}
+tick();
+var cr=document.getElementById("cr");
+document.getElementById("rr").onclick=function(){location.href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"};
+document.getElementById("cb").onclick=function(){cr.className="on"};
+document.getElementById("cx").onclick=function(){cr.className=""};
+</script></body></html>
